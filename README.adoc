@@ -100,7 +100,7 @@ Navigate to this URL to preview the site locally.
 While this command is running, any changes you make to the source files will be instantly reflected in the browser.
 This works by monitoring the project for changes, running the `preview:build` task if a change is detected, and sending the updates to the browser.
 
-Press kbd:[Ctrl+C] to stop the preview server and end the continuous build.
+Press [Ctrl+C] to stop the preview server and end the continuous build.
 
 === Package for Use with Antora
 

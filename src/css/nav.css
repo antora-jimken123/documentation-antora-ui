@@ -272,7 +272,7 @@ html.is-clipped--nav {
   display: flex;
   flex-grow: 1;
   padding-left:100px;
-  padding-right:300px;
+  padding-right:10px;
 }
 
 .navbar-item__brand-wrapper a:hover {
